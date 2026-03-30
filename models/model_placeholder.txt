@@ -1,0 +1,15 @@
+# HELIOS - ML Model Placeholder
+# ================================
+# This directory is reserved for the trained scikit-learn classification model.
+#
+# To add a real ML model:
+#   1. Train a classifier (e.g., TF-IDF + LogisticRegression) on labeled news data
+#   2. Save it using: joblib.dump(model, "models/model.pkl")
+#   3. Load it in processing/classifier.py (see the commented extension block)
+#
+# Recommended approach for training data:
+#   - Use the AG News dataset (available on Hugging Face)
+#   - Or collect labeled crisis news from GDELT Project (https://www.gdeltproject.org/)
+#
+# The keyword-based classifier in processing/classifier.py will continue to work
+# as a fallback until this model is trained and integrated.
